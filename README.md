@@ -14,4 +14,4 @@ npx skills add https://github.com/MKuckert/skills
 
 | Skill | Description |
 | --- | --- |
-| [`experiment-design`](experiment-design/SKILL.md) | Helps formulate experiments (e.g. A/B tests, pilots, hypothesis checks) along a structured template: setup, changed variables, hypotheses, counter-hypotheses, evaluation and execution. Turns unstructured brain dumps into the template. *(German)* |
+| [`experiment-design`](.agents/skills/experiment-design/SKILL.md) | Helps formulate experiments (e.g. A/B tests, pilots, hypothesis checks) along a structured template: setup, changed variables, hypotheses, counter-hypotheses, evaluation and execution. Turns unstructured brain dumps into the template. *(German)* |
