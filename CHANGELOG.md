@@ -10,3 +10,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - `architecture-grill` skill: pragmatic, architecture-agnostic grilling of projects across data, cross-cutting concerns, NFRs, and operations, with a synthesis and artifact proposal.
+- `pr-feedback` skill: fetch, triage, and address review feedback on a GitHub pull request or GitLab merge request, using the project's documented workflow where available.
