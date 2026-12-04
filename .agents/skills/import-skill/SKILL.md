@@ -18,9 +18,13 @@ Repository conventions live in `AGENTS.md` (English only, `GLOSSARY.md` terms, C
 3. **Translate to English.** Translate everything that is not English: frontmatter `description`, body, supporting files, comments in scripts, and file names (e.g. `vorlage.md` → `template.md`). Rules:
    - Update every reference to a renamed file, in all files.
    - Use `GLOSSARY.md` terms where defined.
-   - Preserve meaning, structure, headings hierarchy, and code verbatim. Don't add or drop instructions.
-   - Language-specific instructions (e.g. "write in German") become an English instruction with the same effect — ask the user whether the skill's *output* language should stay as it was.
-   - Keep `description` ≤ 1024 chars and keep its trigger phrases ("Use when …").
+   - Preserve meaning, structure, headings hierarchy, and code verbatim. Don't
+     add or drop instructions.
+   - Language-specific instructions (e.g. "write in German") become an English
+     instruction with the same effect — ask the user whether the skill's
+     *output* language should stay as it was.
+   - Keep `description` ≤ 1024 chars and keep its trigger phrases ("Use when
+     …").
 
 4. **Short review.** Check and report findings as a compact list (no fixes yet):
    - Frontmatter valid; `name` matches directory.
@@ -31,9 +35,9 @@ Repository conventions live in `AGENTS.md` (English only, `GLOSSARY.md` terms, C
 
 5. **Confirm with the user.** Show: target path, file list (old → new names), translation notes, review findings with proposed fixes. Ask whether to apply the fixes and whether everything is in place. Do not write anything to the repo before the user confirms. Apply only the fixes the user accepted.
 
-6. **Write the files** to `<name>/`.
+6. **Write the files** to `.agents/skills/<name>/`.
 
-7. **Update `README.md`.** Add a row to the "Available skills" table, sorted alphabetically: ``| [`<name>`](<name>/SKILL.md) | <one- or two-sentence summary> |``. Append ` *(<Language>)*` if the skill's output language is not English.
+7. **Update `README.md`.** Add a row to the "Available skills" table, sorted alphabetically: ``| [`<name>`](.agents/skills/<name>/SKILL.md) | <one- or two-sentence summary> |``. Append ` *(<Language>)*` if the skill's output language is not English.
 
 8. **Update `CHANGELOG.md`.** Add `- \`<name>\` skill: <short summary>` under `## [Unreleased]` → `### Added`. Create the file with the Keep a Changelog header if missing.
 
