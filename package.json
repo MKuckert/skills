@@ -1,0 +1,11 @@
+{
+  "name": "mkuckert-skills",
+  "version": "0.2",
+  "private": true,
+  "description": "Martin Kuckert's agent skills for real engineering",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mkuckert/skills"
+  },
+  "license": "MIT"
+}
