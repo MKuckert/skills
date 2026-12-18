@@ -1,6 +1,6 @@
 ---
 name: more-code-review
-description: "Extends the code-review skill with a third, Security axis: runs Standards, Spec, and an OWASP Top 10:2025-based Security review of the changes since a fixed point in parallel sub-agents and reports them side by side. Use when the user wants a security review of a branch, PR, or diff, or a code review that includes security."
+description: "Extends and supersedes the code-review skill with a third, Security axis: runs Standards, Spec, and an OWASP Top 10:2025-based Security review of the changes since a fixed point in parallel sub-agents and reports them side by side. Use whenever the code-review skill would apply — reviewing a branch, PR, diff, work-in-progress changes, or \"review since X\" — and prefer it over code-review (it loads code-review itself). Also use when the user wants a security review."
 ---
 
 Three-axis review of the changes since a fixed point. It builds on the `code-review` skill, which owns the **Standards** and **Spec** axes, and adds:
