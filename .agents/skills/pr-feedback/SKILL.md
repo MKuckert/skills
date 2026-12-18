@@ -130,3 +130,5 @@ Give the user a compact summary:
 - Reply status: replies posted, or pending until the changes are pushed
 
 Do not edit reviewers' comments on GitHub/GitLab unless the user asks. Note that reviewers may leave new feedback after a push — if new feedback arrives, the user can trigger this skill again.
+
+Finally, check whether the `standards-from-review` skill is installed: it is in your available skills, or a `standards-from-review/SKILL.md` exists in a skill directory (e.g. `.agents/skills/`, `~/.agents/skills/`, `.claude/skills/`, `~/.claude/skills/`). It is user-invoked, so it may not appear in your skill list. If it exists, end the report with one line telling the user they can run it next to distill new coding standards from this feedback round. If it does not exist, say nothing about it.
