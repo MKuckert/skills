@@ -10,6 +10,31 @@ Install via the [`skills`](https://www.npmjs.com/package/skills) CLI:
 npx skills add https://github.com/MKuckert/skills
 ```
 
+### Agent Package Manager (APM)
+
+Alternatively, install via Microsoft's [Agent Package Manager (APM)](https://github.com/microsoft/apm) (for example `brew install apm` or `pip install apm-cli`):
+
+```bash
+# All skills
+apm install MKuckert/skills
+
+# A single skill (saved to apm.yml)
+apm install MKuckert/skills --skill architecture-grill
+```
+
+Or declare the dependency in your project's `apm.yml` and run `apm install`:
+
+```yaml
+dependencies:
+  apm:
+    - git: MKuckert/skills
+      skills:
+        - architecture-grill
+        - pr-feedback
+```
+
+APM records the exact commit in `apm.lock.yaml`. Commit it so every clone gets the same skills.
+
 ## Available skills
 
 | Skill | Description |
